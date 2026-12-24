@@ -153,7 +153,7 @@ once (a set is read in up to three parts, countEntries three per term, findRevol
 
 ## Licence
 
-Code: AGPL-3.0-or-later or commercial
+Code: AGPL-3.0-or-later
 ([LICENSING.md](https://github.com/maschinenlesbar-org/lobbyregister-cli/blob/main/LICENSING.md)).
 Data: the register is published as statutory machine-readable open data (§ 4 Abs. 2
 Lobbyregistergesetz) but with no open licence: the Bundestag's terms apply, which allow download
